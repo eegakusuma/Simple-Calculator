@@ -1,0 +1,46 @@
+# Simple Calculator
+
+num1 = float(input("Enter first number: "))
+num2 = float(input("Enter second number: "))
+
+print("Select operation:")
+print("1. Add")
+print("2. Subtract")
+print("3. Multiply")
+print("4. Divide")
+
+choice = input("Enter choice (1/2/3/4): ")
+
+if choice == '1':
+    print("Result:", num1 + num2)
+
+elif choice == '2':
+    print("Result:", num1 - num2)
+
+elif choice == '3':
+    print("Result:", num1 * num2)
+
+elif choice == '4':
+    if num2 != 0:
+        print("Result:", num1 / num2)
+    else:
+        print("Error! Division by zero")
+
+else:
+    print("Invalid input")
+# This is a sample Python script.
+
+# Press Ctrl+F5 to execute it or replace it with your code.
+# Press Double Shift to search everywhere for classes, files, tool windows, actions, and settings.
+
+
+def print_hi(name):
+    # Use a breakpoint in the code line below to debug your script.
+    print(f'Hi, {name}')  # Press F9 to toggle the breakpoint.
+
+
+# Press the green button in the gutter to run the script.
+if __name__ == '__main__':
+    print_hi('PyCharm')
+
+# See PyCharm help at https://www.jetbrains.com/help/pycharm/
